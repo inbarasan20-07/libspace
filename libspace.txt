@@ -1,0 +1,8 @@
+test_list = [4, 5, 2, 8]
+K = 3
+res = [i for i in test_list for j in range(K)]  # [4, 4, 4, 5, 5, 5, 2, 2, 2, 8, 8, 8]
+class Extended_A(A):
+    def get_B(self):
+        old_b = super().get_B()
+        new_b = Extended_B.from_old_B(old_b)
+        return new_b
